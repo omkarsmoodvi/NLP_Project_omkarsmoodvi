@@ -1,0 +1,50 @@
+# macOS archive and Finder metadata
+__MACOSX/
+._*
+.DS_Store
+
+# Environment and secret credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node dependencies
+node_modules/
+
+# Temporary and log files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*.log
+Thumbs.db
+
+# IDE-generated temporary files
+.vscode/
+.idea/
+.vs/
+*.iml
